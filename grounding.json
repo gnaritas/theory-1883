@@ -1,0 +1,27 @@
+{
+  "slug": "theory-1883",
+  "shop": "Theory 1883",
+  "city_state": "Bremen, GA",
+  "generated": "2026-11-30",
+  "sources": {
+    "press": "https://thecitymenus.com/2026-11-30/greater-haralson-chamber-celebrates-theory-1883-with-ribbon-cutting/ (Greater Haralson Chamber ribbon-cutting coverage, published 2026-11-30; raw bytes saved: evidence/primary/press-thecitymenus.html)",
+    "fb": "Facebook Page 'Theory 1883' intro block, profile.php?id=61594769943297, viewed logged-out 2026-11-30 (raw bytes saved: evidence/primary/fb-intro-m.facebook.html)"
+  },
+  "claims": [
+    {"fact": "Business name: Theory 1883", "source": "press + fb"},
+    {"fact": "Storefront: 521 Pacific Avenue, Bremen, GA 30110, downtown Bremen", "source": "press (address + 'heart of downtown Bremen') + fb intro"},
+    {"fact": "Hours: Monday-Friday 10 a.m. to 6 p.m.; Saturday 10 a.m. to 2 p.m. (Sunday not listed by sources)", "source": "press"},
+    {"fact": "Phone (678) 378-7077", "source": "fb intro"},
+    {"fact": "Email alisa@bremencia.com published by the shop on its own Facebook Page intro", "source": "fb intro"},
+    {"fact": "Retail concept: curated boutique — apparel (elevated everyday pieces, statement dresses, seasonal collections), weekly fresh floral selections, constantly changing gift collection, home and seasonal decor, unexpected finds", "source": "press (owner statement)"},
+    {"fact": "New inventory arrives weekly", "source": "press ('With new inventory arriving weekly...')"},
+    {"fact": "Owner: Alisa Goldin, local entrepreneur and member of the Greater Haralson Chamber Board of Directors", "source": "press"},
+    {"fact": "Official ribbon cutting held by the Greater Haralson Chamber of Commerce; coverage published 2026-11-30", "source": "press"},
+    {"fact": "Owner quote: 'a beautifully curated shopping experience where customers can shop an entire lifestyle, not just an outfit'", "source": "press (direct quote attributed to Goldin)"},
+    {"fact": "Facebook Page: https://www.facebook.com/profile.php?id=61594769943297 (id extracted programmatically from press page raw bytes)", "source": "press raw bytes"},
+    {"fact": "Geo 33.7227361, -85.1412581 for 521 Pacific Avenue, Bremen GA 30110", "source": "OpenStreetMap Nominatim geocode 2026-11-30 (evidence/primary/nominatim-geo.json)"}
+  ],
+  "omitted_for_lack_of_source": [
+    "prices and priceRange", "brand names carried", "opening date exactness beyond Nov 2026 coverage", "Sunday hours", "online ordering", "owner's last-name greeting beyond press", "Instagram presence (not found)"
+  ]
+}

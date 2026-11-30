@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /open
+Disallow: /pixel.gif
+
+Sitemap: https://theory-1883-demo.up.railway.app/sitemap.xml
