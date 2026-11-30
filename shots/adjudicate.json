@@ -1,0 +1,205 @@
+{
+ "headers": {
+  "mobile": {
+   "pill_right": 297,
+   "pill_text": "(678) 378-7077",
+   "vw": 390,
+   "nav_scroll_w": 342,
+   "nav_client_w": 342,
+   "nav_right": 366,
+   "doc_scroll_w": 390
+  },
+  "desktop": {
+   "pill_right": 1156,
+   "pill_text": "(678) 378-7077",
+   "vw": 1280,
+   "nav_scroll_w": 515,
+   "nav_client_w": 515,
+   "nav_right": 1156,
+   "doc_scroll_w": 1280
+  }
+ },
+ "contact_map_mobile": {
+  "frame_left": 234,
+  "frame_right": 366,
+  "frame_w": 132,
+  "vw": 390
+ },
+ "index_desktop": {
+  "cards": [
+   {
+    "left": 124,
+    "width": 242,
+    "pad": "28px 26px 30px",
+    "h3_left": 151,
+    "p_left": 151
+   },
+   {
+    "left": 388,
+    "width": 242,
+    "pad": "28px 26px 30px",
+    "h3_left": 415,
+    "p_left": 415
+   },
+   {
+    "left": 651,
+    "width": 242,
+    "pad": "28px 26px 30px",
+    "h3_left": 678,
+    "p_left": 678
+   },
+   {
+    "left": 915,
+    "width": 242,
+    "pad": "28px 26px 30px",
+    "h3_left": 942,
+    "p_left": 942
+   }
+  ],
+  "bq_left": 719,
+  "bq_padleft": "28px",
+  "bq_border": "3px",
+  "weekly_lh": "43.7px",
+  "details": [
+   {
+    "summary_h": 56,
+    "pad_top": "18px",
+    "pad_bottom": "18px"
+   },
+   {
+    "summary_h": 56,
+    "pad_top": "18px",
+    "pad_bottom": "18px"
+   },
+   {
+    "summary_h": 56,
+    "pad_top": "18px",
+    "pad_bottom": "18px"
+   },
+   {
+    "summary_h": 56,
+    "pad_top": "18px",
+    "pad_bottom": "18px"
+   },
+   {
+    "summary_h": 56,
+    "pad_top": "18px",
+    "pad_bottom": "18px"
+   }
+  ],
+  "footlinks": [
+   {
+    "top": 3636,
+    "h": 28,
+    "lh": "27px"
+   },
+   {
+    "top": 3664,
+    "h": 28,
+    "lh": "27px"
+   },
+   {
+    "top": 3692,
+    "h": 28,
+    "lh": "27px"
+   },
+   {
+    "top": 3720,
+    "h": 28,
+    "lh": "27px"
+   },
+   {
+    "top": 3748,
+    "h": 28,
+    "lh": "27px"
+   }
+  ]
+ },
+ "desktop_notes": {
+  "/apparel": {
+   "note": {
+    "note_right": 1020,
+    "strip_right": 1046,
+    "vw": 1280
+   },
+   "cta": null,
+   "map": null
+  },
+  "/shop": {
+   "note": {
+    "note_right": 1042,
+    "strip_right": 1046,
+    "vw": 1280
+   },
+   "cta": null,
+   "map": null
+  },
+  "/contact": {
+   "note": null,
+   "cta": null,
+   "map": {
+    "right": 1046,
+    "vw": 1280
+   }
+  }
+ },
+ "index_mobile_footer": {
+  "links": [
+   {
+    "text": "(678) 378-7077",
+    "dec": "none"
+   },
+   {
+    "text": "alisa@bremencia.com",
+    "dec": "none"
+   },
+   {
+    "text": "Facebook Page",
+    "dec": "none"
+   },
+   {
+    "text": "Shop the Collections",
+    "dec": "none"
+   },
+   {
+    "text": "Apparel & Dresses",
+    "dec": "none"
+   },
+   {
+    "text": "Florals, Gifts & Hom",
+    "dec": "none"
+   },
+   {
+    "text": "Visit & Contact",
+    "dec": "none"
+   },
+   {
+    "text": "Privacy",
+    "dec": "none"
+   },
+   {
+    "text": "Get directions",
+    "dec": "none"
+   }
+  ],
+  "cols": [
+   {
+    "left": 24,
+    "width": 342
+   },
+   {
+    "left": 24,
+    "width": 342
+   },
+   {
+    "left": 24,
+    "width": 342
+   }
+  ],
+  "footline": {
+   "left": 24,
+   "right": 366
+  },
+  "vw": 390
+ }
+}

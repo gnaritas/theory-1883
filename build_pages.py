@@ -419,7 +419,7 @@ def page_contact():
         '<p class="lede">The shop sits on Pacific Avenue in downtown Bremen. Stop in, ring the number, or leave a note below and the shop will answer by the method you leave.</p>'
         "</div></section>"
         '<section class="pagebody"><div class="wrap">'
-        '<div class="cols" style="display:grid;grid-template-columns:1fr 1.2fr;gap:44px;align-items:stretch">'
+        '<div class="cols contactcols">'
         '<div class="infogrid">'
         '<div class="infoitem"><span class="kicker">Address</span><p>' + STREET + "<br>Bremen, GA 30110 — downtown Bremen</p></div>"
         '<div class="infoitem"><span class="kicker">Hours</span><p>Monday–Friday · 10am–6pm<br>Saturday · 10am–2pm<br><span style="color:var(--ink-soft);font-size:15px">Call ahead for a specific visit.</span></p></div>'

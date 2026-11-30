@@ -1,0 +1,18 @@
+apparel_desktop              VERDICT: DEFECTS - The text "Ask about current arrivals by phone — (678) 378-7077." is clipped by the right edge of the page.
+apparel_mobile               VERDICT: DEFECTS - Uneven margins/spacing in the footer between the "EXPLORE" and "HOURS" sections and their respective lists, and between the "HOURS" section and the copyright information.
+contact_desktop              VERDICT: DEFECTS - map tiles are blank/grey
+contact_mobile               VERDICT: DEFECTS - The map iframe has a "Maps" button that is partially clipped on the left side.
+florals-gifts_desktop        VERDICT: CLEAN
+florals-gifts_mobile         VERDICT: CLEAN
+index_desktop                VERDICT: DEFECTS - The "Gifting" card's content is slightly misaligned to the left compared to the other cards, The "Home" card's content is slightly misaligned to the left compared to the other cards, The "New inventory arrives weekly" text in the dark band has slightly uneven line spacing, The "Theory 1883 will be a beautifully curated shopping experience..." quote block has a slightly misaligned left rule, The "Questions before you visit" accordion rows have inconsistent top and bottom padding, The footer's "EXPLORE" section has inconsistent line spacing between items, The footer's "HOURS" section has inconsistent line spacing between items
+index_mobile                 VERDICT: DEFECTS - footer text 'Facebook Page' is not underlined like the other links, footer text 'Privacy' is not underlined like the other links
+notfound_desktop             VERDICT: CLEAN
+notfound_mobile              VERDICT: DEFECTS - The phone number in the header is clipped on the right.
+privacy_desktop              VERDICT: CLEAN
+privacy_mobile               VERDICT: CLEAN
+shop_desktop                 VERDICT: DEFECTS - The text "The fastest way to ask about what's in this week is a phone call." is cut off on the right side.
+shop_mobile                  VERDICT: CLEAN
+thanks_desktop               VERDICT: CLEAN
+thanks_mobile                VERDICT: DEFECTS - The phone number in the header is clipped
+og                           VERDICT: CLEAN
+BATTERY: PASS (17 shots, 0 flagged)
